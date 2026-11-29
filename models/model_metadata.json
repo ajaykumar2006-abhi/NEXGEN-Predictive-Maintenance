@@ -1,0 +1,143 @@
+{
+  "model_name": "Random Forest",
+  "threshold": 0.48992193337923917,
+  "calibration": "Platt scaling fitted on the validation partition",
+  "metrics": {
+    "threshold": 0.48992193337923917,
+    "precision": 0.9272727272727272,
+    "recall": 0.75,
+    "f1": 0.8292682926829268,
+    "roc_auc": 0.9791209962245767,
+    "pr_auc": 0.8742257023309257,
+    "true_positive": 51,
+    "false_positive": 4,
+    "true_negative": 1928,
+    "false_negative": 17,
+    "flagged": 55,
+    "support": 2000
+  },
+  "validation_metrics": {
+    "threshold": 0.48992193337923917,
+    "precision": 0.92,
+    "recall": 0.6764705882352942,
+    "f1": 0.7796610169491526,
+    "roc_auc": 0.9796918767507002,
+    "pr_auc": 0.8436191962242509,
+    "true_positive": 46,
+    "false_positive": 4,
+    "true_negative": 1928,
+    "false_negative": 22,
+    "flagged": 50,
+    "support": 2000
+  },
+  "comparison": {
+    "Random Forest": {
+      "validation": {
+        "threshold": 0.48992193337923917,
+        "precision": 0.92,
+        "recall": 0.6764705882352942,
+        "f1": 0.7796610169491526,
+        "roc_auc": 0.9796918767507002,
+        "pr_auc": 0.8436191962242509,
+        "true_positive": 46,
+        "false_positive": 4,
+        "true_negative": 1928,
+        "false_negative": 22,
+        "flagged": 50,
+        "support": 2000
+      },
+      "validation_threshold": 0.48992193337923917,
+      "test_at_selected_threshold": {
+        "threshold": 0.48992193337923917,
+        "precision": 0.9272727272727272,
+        "recall": 0.75,
+        "f1": 0.8292682926829268,
+        "roc_auc": 0.9791209962245767,
+        "pr_auc": 0.8742257023309257,
+        "true_positive": 51,
+        "false_positive": 4,
+        "true_negative": 1928,
+        "false_negative": 17,
+        "flagged": 55,
+        "support": 2000
+      },
+      "test_pr_auc": 0.8742257023309257,
+      "raw_validation_pr_auc": 0.8436191962242509
+    },
+    "XGBoost": {
+      "validation": {
+        "threshold": 0.5602721078110239,
+        "precision": 0.9122807017543859,
+        "recall": 0.7647058823529411,
+        "f1": 0.832,
+        "roc_auc": 0.9777090183899647,
+        "pr_auc": 0.8394475764489178,
+        "true_positive": 52,
+        "false_positive": 5,
+        "true_negative": 1927,
+        "false_negative": 16,
+        "flagged": 57,
+        "support": 2000
+      },
+      "validation_threshold": 0.5602721078110239,
+      "test_at_selected_threshold": {
+        "threshold": 0.48992193337923917,
+        "precision": 0.8870967741935484,
+        "recall": 0.8088235294117647,
+        "f1": 0.8461538461538461,
+        "roc_auc": 0.9663028254780173,
+        "pr_auc": 0.8818759844870552,
+        "true_positive": 55,
+        "false_positive": 7,
+        "true_negative": 1925,
+        "false_negative": 13,
+        "flagged": 62,
+        "support": 2000
+      },
+      "test_pr_auc": 0.8818759844870552,
+      "raw_validation_pr_auc": 0.8394475764489178
+    }
+  },
+  "split": {
+    "train_rows": 6000,
+    "validation_rows": 2000,
+    "test_rows": 2000,
+    "train_failures": 203,
+    "validation_failures": 68,
+    "test_failures": 68,
+    "method": "stratified holdout; no genuine timestamp in AI4I 2020"
+  },
+  "dataset": {
+    "original_rows": 10000,
+    "valid_rows": 10000,
+    "removed_missing": 0,
+    "removed_duplicates": 0,
+    "removed_invalid_type": 0,
+    "removed_invalid_numeric": 0,
+    "removed_invalid_sensor": 0,
+    "removed_total": 0,
+    "failure_count": 339,
+    "failure_rate": 3.39,
+    "has_timestamp": false,
+    "has_equipment_id": false
+  },
+  "seed": 42,
+  "features": [
+    "type_encoded",
+    "air_temperature_k",
+    "process_temperature_k",
+    "rotational_speed_rpm",
+    "torque_nm",
+    "tool_wear_min",
+    "temperature_delta_k",
+    "mechanical_power_w",
+    "torque_wear_index",
+    "thermal_stress_index",
+    "torque_speed_ratio"
+  ],
+  "anomaly_bounds": [
+    0.4112426043806536,
+    0.613260588591379
+  ],
+  "validation_design": "Stratified 60/20/20 holdout; no timestamps exist in AI4I 2020."
+}
